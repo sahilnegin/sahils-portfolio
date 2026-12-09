@@ -1,12 +1,26 @@
-# React + Vite
+# Sahil Negi — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio of **Sahil Negi**, backend & full-stack developer (Python, FastAPI, Django, React).
 
-Currently, two official plugins are available:
+Built with React, Vite, Tailwind CSS v4 and Framer Motion.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Run locally
 
-## Expanding the ESLint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Edit content
+
+All text, links, projects and skills live in [`src/data.js`](src/data.js) — no need to touch components.
+
+- **Resume:** add `resume.pdf` to `public/` and set `resume: 'resume.pdf'`.
+- **Contact form:** create a free form at [formspree.io](https://formspree.io) and set `formspreeId`. Without it, the form opens the visitor's email app.
+- **Live demos:** set a project's `live` URL to show a "Live demo" link.
+
+## Deploy (GitHub Pages)
+
+```bash
+npm run deploy
+```

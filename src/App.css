@@ -1,9 +1,0 @@
-/* @import "tailwindcss"; */
-import tailwindcss from '@tailwindcss/vite'
-body {
-  background-color: #121212;
-  color: white;
-}
-html {
-  scroll-behavior: smooth;
-}

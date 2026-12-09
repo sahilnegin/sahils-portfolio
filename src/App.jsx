@@ -1,56 +1,34 @@
-// import { HashRouter, Routes, Route, useLocation } from 'react-router-dom'
-// import { AnimatePresence } from 'framer-motion'
-// import Navbar from '../components/navbar'
-// import Home from '../pages/Home'
-// import Projects from '../pages/Projects'
-// import Skills from '../pages/Skills'
-// import Contact from '../pages/Contact'
-
-// function AnimatedRoutes() {
-//   const location = useLocation()
-
-//   return (
-//     <AnimatePresence mode="wait">
-//       <Routes location={location} key={location.pathname}>
-//         <Route path="/" element={<Home />} />
-//         <Route path="/projects" element={<Projects />} />
-//         <Route path="/skills" element={<Skills />} />
-//         <Route path="/contact" element={<Contact />} />
-//       </Routes>
-//     </AnimatePresence>
-//   )
-// }
-
-// export default function App() {
-//   return (
-//     <HashRouter>
-//       <Navbar />
-//       <AnimatedRoutes />
-//     </HashRouter>
-//   )
-// }
-import Navbar from "../components/navbar";
-import Home from "../pages/Home";
-import Projects from "../pages/Projects";
-import Skills from "../pages/Skills";
-import Contact from "../pages/Contact";
+import { MotionConfig } from 'framer-motion'
+import Navbar from './components/Navbar'
+import Footer from './components/Footer'
+import Hero from './sections/Hero'
+import About from './sections/About'
+import Experience from './sections/Experience'
+import Services from './sections/Services'
+import Projects from './sections/Projects'
+import Skills from './sections/Skills'
+import Contact from './sections/Contact'
 
 export default function App() {
   return (
-    <div className="h-screen snap-y snap-mandatory overflow-y-scroll scroll-smooth bg-[#0e0e0e] text-white">
+    <MotionConfig reducedMotion="user">
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:text-zinc-900"
+      >
+        Skip to content
+      </a>
       <Navbar />
-      <section id="home" className="snap-start">
-        <Home />
-      </section>
-      <section id="projects" className="snap-start">
+      <main id="main">
+        <Hero />
+        <About />
+        <Experience />
         <Projects />
-      </section>
-      <section id="skills" className="snap-start">
         <Skills />
-      </section>
-      <section id="contact" className="snap-start">
+        <Services />
         <Contact />
-      </section>
-    </div>
-  );
+      </main>
+      <Footer />
+    </MotionConfig>
+  )
 }

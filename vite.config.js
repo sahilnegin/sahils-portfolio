@@ -3,16 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  // base: '/Sahils-portfolio/',  
+  // Relative asset paths so the build works on GitHub Pages
+  // (served from /Sahils-portfolio/) as well as any other host.
+  base: './',
 })
-
-
-
-// import tailwindcss from '@tailwindcss/vite'
-
-// // https://vite.dev/config/
-// export default defineConfig(({ mode }) => ({
-//   plugins: [react(), tailwindcss()],
-  // base: mode === 'production' ? '/Sahils-portfolio/' : '/',
-
-// }))
